@@ -4,7 +4,7 @@ const express = require('express')
 const data = require("./MOCK_DATA.json")
 
 const app = express();
-const PORT = 3000;
+const port = process.env.PORT || 3000;
 
 
 //  routeees 
@@ -13,4 +13,5 @@ app.get("/users", (req, res) =>{
     return res.json(data)
 })
 
-app.listen(PORT, () => console.log(`server stated at PORT:${PORT}`))
+
+app.listen(port, ()=> console.log(`server stated at PORT:${port}`))
