@@ -1,6 +1,5 @@
 const express = require('express');
-const data = require('./MOCK_DATA.json');
-
+const data = require("../MOCK_DATA.json")
 const app = express();
 
 // Routes

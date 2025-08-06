@@ -11,5 +11,14 @@
   },
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theceorakesh/user-api.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/theceorakesh/user-api/issues"
+  },
+  "homepage": "https://github.com/theceorakesh/user-api#readme"
 }
