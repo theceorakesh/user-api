@@ -1,21 +1,16 @@
-const express = require('express')
-
-// data
-const data = require("./MOCK_DATA.json")
+const express = require('express');
+const data = require('./MOCK_DATA.json');
 
 const app = express();
-const port = process.env.PORT || 3000;
 
+// Routes
+app.get('/users', (req, res) => {
+  res.json(data);
+});
 
-//  routeees 
+app.get('/', (req, res) => {
+  res.json('Welcome to User');
+});
 
-app.get("/users", (req, res) =>{
-    return res.json(data)
-})
-
-server.get('/', (req, res) => {
-    res.json('Welcome to User')
-})
-
-
-app.listen(port, ()=> console.log(`server stated at PORT:${port}`))
+// Export as Vercel handler
+module.exports = app;
