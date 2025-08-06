@@ -13,5 +13,9 @@ app.get("/users", (req, res) =>{
     return res.json(data)
 })
 
+server.get('/', (req, res) => {
+    res.json('Welcome to User')
+})
+
 
 app.listen(port, ()=> console.log(`server stated at PORT:${port}`))
